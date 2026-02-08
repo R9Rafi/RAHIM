@@ -1,0 +1,7 @@
+{
+  "name": "AK-47 CYBERFORCE: Security Demo",
+  "description": "An educational cybersecurity simulation and awareness tool featuring a futuristic UI and interactive security modules.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
